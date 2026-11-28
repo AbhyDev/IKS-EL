@@ -1,0 +1,90 @@
+[
+  {
+    "id": "turmeric",
+    "title": "Turmeric wound care",
+    "kind": "historical",
+    "claim": "A method of promoting wound healing in a patient by administering an effective amount of turmeric powder as the wound-healing agent.",
+    "patent_id": "US5401504A",
+    "priority_date": "1993-12-28",
+    "claim_locator": "Claim 1, adapted",
+    "patent_url": "https://patents.google.com/patent/US5401504A/en",
+    "context_url": "https://www.wipo.int/export/sites/www/tk/en/docs/use-of-turmeric-in-wound-healing-e.pdf",
+    "note": "CSIR challenged the US patent using documentary prior art. The claims were cancelled on re-examination.",
+    "expected": ["TK-TURMERIC"]
+  },
+  {
+    "id": "neem",
+    "title": "Neem and plant fungi",
+    "kind": "historical",
+    "claim": "A method for controlling fungi on plants by applying a formulation of hydrophobic solvent-extracted neem oil, an emulsifying surfactant and water.",
+    "patent_id": "EP0436257B1",
+    "priority_date": "1989-12-26",
+    "claim_locator": "Claim 1, abbreviated and adapted",
+    "patent_url": "https://patents.google.com/patent/EP0436257B1/en",
+    "context_url": "https://www.epo.org/en/boards-of-appeal/decisions/t010416eu1",
+    "note": "The EPO appeal was dismissed. The Board found that the main request lacked inventive step even though the earlier document did not disclose certain claim elements.",
+    "expected": ["TK-NEEM"]
+  },
+  {
+    "id": "basmati",
+    "title": "Basmati rice characteristics",
+    "kind": "historical",
+    "claim": "A rice grain defined by specified starch and chalk indices, a 2-acetyl-1-pyrroline concentration range, a length to width ratio of about 3.5 to 4.5, and a lengthwise increase of approximately 75 to 150 percent when cooked.",
+    "patent_id": "US5663484A",
+    "priority_date": "1994-07-08",
+    "claim_locator": "Claim 15, abbreviated and adapted",
+    "patent_url": "https://patents.google.com/patent/US5663484A/en",
+    "context_url": "https://patents.google.com/patent/US5663484C1/en",
+    "note": "Re-examination narrowed the patent. The certificate records the cancellation of claim 15 and the retention of other claims.",
+    "expected": ["TK-BASMATI"]
+  },
+  {
+    "id": "turmeric-hi",
+    "title": "Turmeric claim in Hindi",
+    "kind": "synthetic",
+    "claim": "एक रोगी के घाव को भरने के लिए उसे हल्दी का चूर्ण देने की एक विधि।",
+    "note": "Hindi-language teaching variant of the turmeric case.",
+    "expected": ["TK-TURMERIC"]
+  },
+  {
+    "id": "neem-ta",
+    "title": "Neem claim in Tamil",
+    "kind": "synthetic",
+    "claim": "தாவரங்களில் பூஞ்சை வளர்ச்சியைக் கட்டுப்படுத்த வேம்பு எண்ணெயைப் பயன்படுத்தும் ஒரு முறை.",
+    "note": "Tamil-language teaching variant of the neem case.",
+    "expected": ["TK-NEEM"]
+  },
+  {
+    "id": "stepwell",
+    "title": "Stepped water storage",
+    "kind": "synthetic",
+    "claim": "An underground stepwell in which a stepped passage from ground level leads through pavilions to a water storage tank and a vertical well shaft.",
+    "priority_date": "2024-01-15",
+    "note": "Synthetic architecture claim based on the stepwell entry in the syllabus.",
+    "expected": ["TK-STEPWELL"]
+  },
+  {
+    "id": "turmeric-control",
+    "title": "Turmeric packaging control",
+    "kind": "synthetic",
+    "claim": "A paper packaging label that uses turmeric as a yellow colorant in a dry indicator strip for detecting humidity inside a shipping carton.",
+    "note": "Shared material with the wound-care source, but a different application.",
+    "expected": []
+  },
+  {
+    "id": "neem-control",
+    "title": "Neem varnish control",
+    "kind": "synthetic",
+    "claim": "A varnish containing neem oil for polishing wooden furniture and reducing scuff marks during transportation.",
+    "note": "Shares neem oil terminology with the plant-fungicide source.",
+    "expected": []
+  },
+  {
+    "id": "unrelated-control",
+    "title": "Unrelated electronics control",
+    "kind": "synthetic",
+    "claim": "A radio receiver that selects a synchronization sequence from a digital buffer in response to a measured carrier offset.",
+    "note": "An unrelated electronics claim for testing the no-match path.",
+    "expected": []
+  }
+]

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#22322a">
+  <title>IKS Prior Art Lab</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#screen"><span class="brand-mark" aria-hidden="true">✳</span><span>IKS Prior Art Lab<small>RV College of Engineering</small></span></a>
+    <nav aria-label="Workspace">
+      <a href="#screen" data-view="screen"><span aria-hidden="true">⌕</span> Claim screening</a>
+      <a href="#sources" data-view="sources"><span aria-hidden="true">▤</span> Source library</a>
+      <a href="#registry" data-view="registry"><span aria-hidden="true">◈</span> Evidence registry</a>
+      <a href="#evaluation" data-view="evaluation"><span aria-hidden="true">▥</span> Evaluation</a>
+    </nav>
+    <div class="sidebar-footer"><span>HS271TA · Unit V</span><p>Safeguarding traditional knowledge</p></div>
+  </aside>
+
+  <main>
+    <header class="topbar"><span>Indian Knowledge Systems</span><span id="connection" class="connection">Checking configuration</span></header>
+
+    <section id="screen" class="view">
+      <div class="page-heading">
+        <p class="eyebrow">Prior-art screening</p>
+        <h1>Patent claim review</h1>
+        <p>Compare a patent claim with documented Indian traditional knowledge and inspect the evidence for each overlap.</p>
+      </div>
+
+      <div class="screen-layout">
+        <section class="card claim-card" aria-labelledby="claim-heading">
+          <div class="card-heading"><div><h2 id="claim-heading">Patent claim</h2><p>Paste a claim or load a documented case.</p></div><button id="clear-claim" class="quiet-button" type="button">Clear</button></div>
+          <form id="analyze-form">
+            <label class="sr-only" for="claim">Claim text</label>
+            <textarea id="claim" minlength="15" maxlength="3000" rows="6" required placeholder="Enter the text of an independent patent claim…"></textarea>
+            <p id="selected-case" class="case-note" hidden></p>
+            <div class="fields">
+              <label>Patent number <span>Optional</span><input id="patent-id" maxlength="45" placeholder="e.g. US5401504A"></label>
+              <label>Priority date <span>Optional</span><input id="priority-date" type="date"></label>
+            </div>
+            <div class="form-footer">
+              <label class="mode-label" for="mode">Analysis mode<select id="mode"><option value="demo">Offline demo</option><option value="groq" disabled>Groq · API key required</option></select></label>
+              <button id="run" class="primary" type="submit">Run screening <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="checks"><label><input id="save" type="checkbox" checked> Save verified findings</label><label id="epo-option" hidden><input id="search-patents" type="checkbox"> Search EPO patents</label></div>
+            <p id="groq-note" class="case-note" hidden>Groq receives the claim text and selected source passages.</p>
+            <p id="screen-error" class="error" role="alert" hidden></p>
+          </form>
+        </section>
+
+        <aside class="card case-card" aria-labelledby="cases-heading">
+          <div class="card-heading"><div><h2 id="cases-heading">Sample claims</h2><p>Historical cases and teaching examples</p></div></div>
+          <div id="case-list" class="case-list"><span class="muted">Loading sample claims…</span></div>
+        </aside>
+      </div>
+
+      <section id="result" class="result" aria-live="polite" aria-busy="false">
+        <div class="empty card"><span class="empty-icon" aria-hidden="true">⌕</span><div><h2>Evidence report</h2><p>Run screening to see matched passages, the verification trail, and any claim elements the evidence leaves open.</p></div></div>
+      </section>
+    </section>
+
+    <section id="sources" class="view" hidden>
+      <div class="page-heading"><p class="eyebrow">Traditional knowledge corpus</p><h1>Source library</h1><p>Browse public records and add published passages to the local corpus.</p></div>
+      <div class="list-toolbar"><label class="sr-only" for="source-search">Search sources</label><input id="source-search" type="search" placeholder="Search sources by title, term, or publisher"><button class="primary" type="button" id="open-add">Add a source <span aria-hidden="true">+</span></button></div>
+      <div id="source-list" class="collection" aria-live="polite"></div>
+    </section>
+
+    <section id="registry" class="view" hidden>
+      <div class="page-heading"><p class="eyebrow">Versioned records</p><h1>Evidence registry</h1><p>Search saved findings and check their timestamps, versions, and integrity hashes.</p></div>
+      <div class="list-toolbar"><label class="sr-only" for="registry-search">Search findings</label><input id="registry-search" type="search" placeholder="Search findings by patent, claim, or source"></div>
+      <div id="registry-list" class="collection" aria-live="polite"></div>
+    </section>
+
+    <section id="evaluation" class="view" hidden>
+      <div class="page-heading"><p class="eyebrow">Reproducible benchmark</p><h1>Evaluation</h1><p>Compare the agent workflow with keyword search and a single-pass retrieval baseline on the bundled cases.</p></div>
+      <div class="card padded evaluation-card">
+        <div class="card-heading"><div><h2>Run the offline benchmark</h2><p>Historical claims, multilingual variants, and negative controls</p></div><button id="evaluate" class="primary" type="button">Run benchmark <span aria-hidden="true">↗</span></button></div>
+        <div id="eval-output" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="add-dialog">
+    <form id="source-form" class="dialog-body">
+      <div class="card-heading"><div><h2>Add a public source</h2><p>Records with the same URL and locator receive a new version when edited.</p></div><button class="quiet-button" id="close-add" type="button">Close</button></div>
+      <label>Title<input name="title" required minlength="3" maxlength="160"></label>
+      <div class="fields"><label>Publisher<input name="publisher" required maxlength="100"></label><label>Language<input name="language" required maxlength="40" value="English"></label></div>
+      <label>Public source URL<input name="url" type="url" required placeholder="https://…"></label>
+      <div class="fields"><label>Page or section<input name="locator" required maxlength="160"></label><label>Publication date <span>Optional</span><input name="published_on" type="date"></label></div>
+      <label>Passage<textarea name="passage" minlength="25" maxlength="1800" rows="4" required></textarea></label>
+      <label>Historical context <span>Optional</span><input name="historical_context" maxlength="300"></label>
+      <label>Search concepts <span>Optional</span><textarea name="search_concepts" maxlength="800" rows="2" placeholder="One concept per line, with synonyms separated by commas"></textarea></label>
+      <p class="muted concept-help">Put the main subject first, followed by the uses or features described in the passage.</p>
+      <label id="enrich-option" class="checkbox-row" hidden><input type="checkbox" name="enrich"> Extract search concepts using Groq</label>
+      <p class="error" id="source-error" role="alert" hidden></p>
+      <button class="primary" id="save-source" type="submit">Save source</button>
+    </form>
+  </dialog>
+
+  <dialog id="history-dialog">
+    <div class="dialog-body"><div class="card-heading"><h2>Version history</h2><button class="quiet-button" id="close-history" type="button">Close</button></div><div id="history-content" aria-live="polite"></div></div>
+  </dialog>
+</body>
+</html>

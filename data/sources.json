@@ -1,0 +1,75 @@
+[
+  {
+    "id": "TK-TURMERIC",
+    "title": "Turmeric in traditional wound care",
+    "publisher": "World Trade Organization · statement by India",
+    "url": "https://e-trips.wto.org/En/CouncilMinuteNotifications/Intervention/12509",
+    "locator": "IP/C/M/48, paragraphs 57–58",
+    "passage": "India described the longstanding use of turmeric for wound healing and reported that it collected 32 references for the challenge, including some more than a century old.",
+    "passage_type": "summary",
+    "language": "English",
+    "historical_context": "Retrospective account of the US re-examination. Follow the linked record to identify the earlier material.",
+    "concepts": [["turmeric", "curcuma longa", "haldi", "haridra", "हल्दी", "हरिद्रा", "மஞ்சள்"], ["wound healing", "wound", "wounds", "skin injury", "घाव", "व्रण", "காயம்", "காயங்களை"]]
+  },
+  {
+    "id": "TK-NEEM",
+    "title": "Neem extract as a plant fungicide",
+    "publisher": "European Patent Office",
+    "url": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010416eu1.pdf#page=18",
+    "locator": "T 0416/01, English decision §§4.2–4.4",
+    "passage": "The Board attributed disclosure of the fungicidal use of a neem oil extract on plants to earlier document (8). That document did not identify the solvent or disclose an emulsifying surfactant. The Board found the main request lacked inventive step.",
+    "passage_type": "summary",
+    "language": "English",
+    "published_on": "2005-05-04",
+    "historical_context": "The 2005 appeal decision cites Singh and Singh, Australasian Plant Pathology, pp. 66–67 (1981), as document (8). It assessed inventive step separately from novelty.",
+    "concepts": [["neem", "azadirachta indica", "nimba", "नीम", "வேம்பு"], ["plant fungi", "fungi", "fungal", "fungicide", "fungicidal", "fungus", "कवक", "பூஞ்சை"]]
+  },
+  {
+    "id": "TK-BASMATI",
+    "title": "Basmati cultivation and grain characteristics",
+    "publisher": "APEDA · Ministry of Commerce and Industry, India",
+    "url": "https://apeda.gov.in/BasmatiRice",
+    "locator": "Basmati Rice, product description",
+    "passage": "Basmati is an aromatic, long-grain rice historically grown in the Himalayan foothills of the Indian subcontinent. The traditional grain is slender and becomes markedly longer when cooked.",
+    "passage_type": "summary",
+    "language": "English",
+    "historical_context": "Current product profile documenting historical cultivation. It does not establish the patent's measurement ranges.",
+    "concepts": [["basmati", "rice", "बासमती", "चावल", "பாஸ்மதி", "அரிசி"], ["aromatic", "aroma", "fragrant", "2-acetyl-1-pyrroline", "सुगंधित"], ["slender", "long grain", "long-grain", "length to width ratio"], ["elongates", "elongation", "lengthwise increase", "longer when cooked"]]
+  },
+  {
+    "id": "TK-STEPWELL",
+    "title": "Rani-ki-Vav and stepwell design",
+    "publisher": "UNESCO World Heritage Committee",
+    "url": "https://whc.unesco.org/en/decisions/6111",
+    "locator": "Decision 38 COM 8B.25, Brief synthesis",
+    "passage": "The eleventh-century Rani-ki-Vav in Patan is an underground water-management structure. Its stepped passage descends from ground level through pavilions toward a tank and a vertical well shaft.",
+    "passage_type": "summary",
+    "language": "English",
+    "historical_context": "2014 World Heritage inscription documenting an eleventh-century structure.",
+    "concepts": [["stepwell", "step well", "stepped well", "vav", "baoli", "baori", "बावड़ी", "वाव"], ["tank", "well shaft", "water storage", "groundwater"], ["steps", "stepped passage", "stairs", "stairway", "staircase"]]
+  },
+  {
+    "id": "TK-DHOLAVIRA",
+    "title": "Dholavira water storage and drainage",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1645/",
+    "locator": "Dholavira: a Harappan City, Criterion (iv)",
+    "passage": "At the Harappan city of Dholavira, the urban plan incorporated engineered reservoirs and an extensive drainage system. These surviving features document water management at the settlement.",
+    "passage_type": "summary",
+    "language": "English",
+    "historical_context": "2021 World Heritage inscription describing archaeological remains.",
+    "concepts": [["dholavira", "harappan", "water reservoir", "reservoirs", "reservoir", "जलाशय"], ["drainage", "drains", "channels", "runoff", "run off"]]
+  },
+  {
+    "id": "TK-YOGA",
+    "title": "Controlled breathing and meditation in yoga",
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "url": "https://ich.unesco.org/en/RL/yoga-01163",
+    "locator": "Yoga, element 01163",
+    "passage": "Yoga is a longstanding Indian practice whose repertoire includes postures, meditation and controlled breathing, along with chanting and other techniques.",
+    "passage_type": "summary",
+    "language": "English",
+    "historical_context": "UNESCO inscribed yoga in 2016. The description concerns an established practice.",
+    "concepts": [["yoga", "yogic", "pranayama", "योग", "प्राणायाम", "யோகா"], ["controlled breathing", "breathing", "paced respiration", "श्वास"], ["meditation", "meditative", "ध्यान"]]
+  }
+]
